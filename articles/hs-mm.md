@@ -66,9 +66,9 @@ All the results below are specific to this release of MSigDB.
 ``` r
 
 unique(hs$db_version)
-#> [1] "2026.1.Hs"
+#> [1] "2026.2.Hs"
 unique(mm$db_version)
-#> [1] "2026.1.Mm"
+#> [1] "2026.2.Mm"
 ```
 
 Remove the positional gene sets that correspond to chromosome
@@ -106,7 +106,7 @@ Check how many collections are present in each database.
 message("Number of HS collections: ", nrow(collections_hs))
 #> Number of HS collections: 25
 message("Number of MM collections: ", nrow(collections_mm))
-#> Number of MM collections: 13
+#> Number of MM collections: 14
 ```
 
 **The human database includes more collections than the mouse
@@ -150,7 +150,7 @@ arrange(collections_hs, gs_collection, gs_subcollection)
 ``` r
 
 arrange(collections_mm, gs_collection, gs_subcollection)
-#> # A tibble: 13 × 3
+#> # A tibble: 14 × 3
 #>    gs_collection gs_subcollection  gs_collection_name                
 #>    <chr>         <chr>             <chr>                             
 #>  1 M2            "CGP"             Chemical and Genetic Perturbations
@@ -162,10 +162,11 @@ arrange(collections_mm, gs_collection, gs_subcollection)
 #>  7 M5            "GO:BP"           GO Biological Process             
 #>  8 M5            "GO:CC"           GO Cellular Component             
 #>  9 M5            "GO:MF"           GO Molecular Function             
-#> 10 M5            "MPT"             MP Tumor                          
-#> 11 M7            ""                Immunologic Signature             
-#> 12 M8            ""                Cell Type Signature               
-#> 13 MH            ""                Hallmark
+#> 10 M5            "MPO:MP"          Mammalian Phenotype               
+#> 11 M5            "MPO:MPT"         MP Tumor                          
+#> 12 M7            ""                Immunologic Signature             
+#> 13 M8            ""                Cell Type Signature               
+#> 14 MH            ""                Hallmark
 ```
 
 Check shared collections (matched by name).
@@ -207,7 +208,7 @@ Check mouse-only collections.
 ``` r
 
 sort(setdiff(collections_mm$gs_collection_name, collections_hs$gs_collection_name))
-#> [1] "Immunologic Signature" "MP Tumor"
+#> [1] "Immunologic Signature" "Mammalian Phenotype"   "MP Tumor"
 ```
 
 **The mouse database is not a simple translation of the human one. Many
@@ -225,8 +226,8 @@ count(genesets_hs, gs_source_species, sort = TRUE)
 #> # A tibble: 5 × 2
 #>   gs_source_species     n
 #>   <chr>             <int>
-#> 1 HS                31048
-#> 2 MM                 3959
+#> 1 HS                30779
+#> 2 MM                 3960
 #> 3 RN                   31
 #> 4 RM                    6
 #> 5 DR                    5
@@ -238,7 +239,7 @@ count(genesets_mm, gs_source_species, sort = TRUE)
 #> # A tibble: 3 × 2
 #>   gs_source_species     n
 #>   <chr>             <int>
-#> 1 MM                16719
+#> 1 MM                23532
 #> 2 HS                    6
 #> 3 RN                    2
 ```
@@ -268,26 +269,26 @@ table(genesets_hs$gs_collection_name, genesets_hs$gs_source_species)
 #>   Cancer Modules                          0  431    0    0    0
 #>   Canonical Pathways                      0   19    0    0    0
 #>   Cell Type Signature                     0  866    0    0    0
-#>   Chemical and Genetic Perturbations      5 2582  932    6   29
+#>   Chemical and Genetic Perturbations      5 2586  933    6   29
 #>   Computational Perturbation Signature    0   62    0    0    0
 #>   Curated Cancer Cell Atlas gene sets     0  148    0    0    0
-#>   GO Biological Process                   0 7535    0    0    0
-#>   GO Cellular Component                   0 1080    0    0    0
-#>   GO Molecular Function                   0 1870    0    0    0
-#>   GTRD                                    0  503    0    0    0
+#>   GO Biological Process                   0 6903    0    0    0
+#>   GO Cellular Component                   0 1094    0    0    0
+#>   GO Molecular Function                   0 1916    0    0    0
+#>   GTRD                                    0  501    0    0    0
 #>   Hallmark                                0   50    0    0    0
 #>   HIPC Vaccine Response                   0  346    0    0    0
-#>   Human Phenotype Ontology                0 5793    0    0    0
+#>   Human Phenotype Ontology                0 5932    0    0    0
 #>   ImmuneSigDB                             0 1888 2984    0    0
 #>   KEGG Legacy Pathways                    0  186    0    0    0
-#>   KEGG Medicus Pathways                   0  658    0    0    0
+#>   KEGG Medicus Pathways                   0  790    0    0    0
 #>   MIR_Legacy                              0  221    0    0    0
 #>   miRDB                                   0 2377    0    0    0
 #>   Oncogenic Signature                     0  144   43    0    2
 #>   PID Pathways                            0  196    0    0    0
-#>   Reactome Pathways                       0 1839    0    0    0
+#>   Reactome Pathways                       0 1867    0    0    0
 #>   TFT_Legacy                              0  610    0    0    0
-#>   WikiPathways                            0  925    0    0    0
+#>   WikiPathways                            0  927    0    0    0
 ```
 
 Check only the human-specific collections.
@@ -305,10 +306,10 @@ genesets_hs |>
 #>   Computational Perturbation Signature   62    0    0
 #>   Curated Cancer Cell Atlas gene sets   148    0    0
 #>   HIPC Vaccine Response                 346    0    0
-#>   Human Phenotype Ontology             5793    0    0
+#>   Human Phenotype Ontology             5932    0    0
 #>   ImmuneSigDB                          1888 2984    0
 #>   KEGG Legacy Pathways                  186    0    0
-#>   KEGG Medicus Pathways                 658    0    0
+#>   KEGG Medicus Pathways                 790    0    0
 #>   MIR_Legacy                            221    0    0
 #>   Oncogenic Signature                   144   43    2
 #>   PID Pathways                          196    0    0
@@ -326,9 +327,9 @@ Check how many gene sets are present in each database.
 ``` r
 
 message("Number of HS gene sets: ", nrow(genesets_hs))
-#> Number of HS gene sets: 35049
+#> Number of HS gene sets: 34781
 message("Number of MM gene sets: ", nrow(genesets_mm))
-#> Number of MM gene sets: 16727
+#> Number of MM gene sets: 23540
 ```
 
 **The human database contains a larger number of gene sets than the
@@ -347,9 +348,9 @@ Check the number of gene sets in the shared collections.
 ``` r
 
 message("Number of HS gene sets (shared collections): ", nrow(genesets_hs))
-#> Number of HS gene sets (shared collections): 20891
+#> Number of HS gene sets (shared collections): 20352
 message("Number of MM gene sets (shared collections): ", nrow(genesets_mm))
-#> Number of MM gene sets (shared collections): 15848
+#> Number of MM gene sets (shared collections): 15888
 ```
 
 **The human database includes more gene sets even after subsetting to
@@ -430,14 +431,14 @@ bind_rows(
 #>    collection_name                     n_hs  n_mm n_shared overlap jaccard
 #>    <chr>                              <int> <int>    <int>   <dbl>   <dbl>
 #>  1 Hallmark                              50    50       50   1       1    
-#>  2 GO Molecular Function               1870  1899     1766   0.944   0.882
-#>  3 GO Biological Process               7535  7781     7138   0.947   0.873
-#>  4 BioCarta Pathways                    292   252      252   1       0.863
-#>  5 GO Cellular Component               1080  1067      990   0.928   0.856
-#>  6 Reactome Pathways                   1839  1333     1291   0.968   0.686
-#>  7 Chemical and Genetic Perturbations  3554   984      887   0.901   0.243
-#>  8 WikiPathways                         925   202      105   0.52    0.103
-#>  9 GTRD                                 503   279       41   0.147   0.055
+#>  2 GO Molecular Function               1916  1945     1809   0.944   0.882
+#>  3 BioCarta Pathways                    292   252      252   1       0.863
+#>  4 GO Cellular Component               1094  1088     1011   0.929   0.863
+#>  5 GO Biological Process               6903  7738     6534   0.947   0.806
+#>  6 Reactome Pathways                   1867  1350     1309   0.97    0.686
+#>  7 Chemical and Genetic Perturbations  3559   985      888   0.902   0.243
+#>  8 WikiPathways                         927   200      105   0.525   0.103
+#>  9 GTRD                                 501   279       41   0.147   0.055
 #> 10 miRDB                               2377  1768       10   0.006   0.002
 #> 11 Cell Type Signature                  866   233        0   0       0
 ```
@@ -547,8 +548,8 @@ head(sort(setdiff(unique(mm_shared$gene_symbol), unique(hs_shared$gene_symbol)))
 #>  [1] "0610005C13Rik" "0610009E02Rik" "0610009L18Rik" "0610012D04Rik"
 #>  [5] "0610031O16Rik" "0610033M10Rik" "0610038B21Rik" "0610039K10Rik"
 #>  [9] "0610040B10Rik" "0610040F04Rik" "0610043K17Rik" "1110002J07Rik"
-#> [13] "1110002L01Rik" "1110002O04Rik" "1110006O24Rik" "1110008E08Rik"
-#> [17] "1110015O18Rik" "1110018N20Rik" "1110019D14Rik" "1110020A21Rik"
+#> [13] "1110002L01Rik" "1110002O04Rik" "1110003F10Rik" "1110006O24Rik"
+#> [17] "1110008E08Rik" "1110015O18Rik" "1110018N20Rik" "1110019D14Rik"
 ```
 
 ### All shared gene sets
@@ -591,7 +592,7 @@ Fraction of mouse set-gene pairs not present in the human database.
 ``` r
 
 length(setdiff(mm_h$gs_name_gene, hs_h$gs_name_gene)) / n_distinct(mm_h$gs_name_gene)
-#> [1] 0.01585315
+#> [1] 0.01599221
 ```
 
 ``` r
@@ -621,7 +622,7 @@ Fraction of mouse set-gene pairs not present in the human database.
 ``` r
 
 length(setdiff(mm_cgp$gs_name_gene, hs_cgp$gs_name_gene)) / n_distinct(mm_cgp$gs_name_gene)
-#> [1] 0.07838869
+#> [1] 0.07496566
 ```
 
 ``` r

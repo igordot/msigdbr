@@ -115,9 +115,9 @@ database to make the genes comparable.</p>
 <p>All the results below are specific to this release of MSigDB.</p>
 <div class="sourceCode" id="cb3"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/unique.html" class="external-link">unique</a></span><span class="op">(</span><span class="va">hs</span><span class="op">$</span><span class="va">db_version</span><span class="op">)</span></span>
-<span><span class="co">#&gt; [1] "2026.1.Hs"</span></span>
+<span><span class="co">#&gt; [1] "2026.2.Hs"</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/unique.html" class="external-link">unique</a></span><span class="op">(</span><span class="va">mm</span><span class="op">$</span><span class="va">db_version</span><span class="op">)</span></span>
-<span><span class="co">#&gt; [1] "2026.1.Mm"</span></span></code></pre></div>
+<span><span class="co">#&gt; [1] "2026.2.Mm"</span></span></code></pre></div>
 <p>Remove the positional gene sets that correspond to chromosome
 cytogenetic bands. Including those in any comparisons would not be
 meaningful.</p>
@@ -141,7 +141,7 @@ meaningful.</p>
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/message.html" class="external-link">message</a></span><span class="op">(</span><span class="st">"Number of HS collections: "</span>, <span class="fu"><a href="https://rdrr.io/r/base/nrow.html" class="external-link">nrow</a></span><span class="op">(</span><span class="va">collections_hs</span><span class="op">)</span><span class="op">)</span></span>
 <span><span class="co">#&gt; Number of HS collections: 25</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/message.html" class="external-link">message</a></span><span class="op">(</span><span class="st">"Number of MM collections: "</span>, <span class="fu"><a href="https://rdrr.io/r/base/nrow.html" class="external-link">nrow</a></span><span class="op">(</span><span class="va">collections_mm</span><span class="op">)</span><span class="op">)</span></span>
-<span><span class="co">#&gt; Number of MM collections: 13</span></span></code></pre></div>
+<span><span class="co">#&gt; Number of MM collections: 14</span></span></code></pre></div>
 <p><strong>The human database includes more collections than the mouse
 database.</strong></p>
 <p>Check which collections are present in each database.</p>
@@ -177,7 +177,7 @@ database.</strong></p>
 <span><span class="co">#&gt; <span style="color: #BCBCBC;">25</span> H             <span style="color: #949494;">""</span>                <span style="color: #949494;">"</span>Hallmark<span style="color: #949494;">"</span></span></span></code></pre></div>
 <div class="sourceCode" id="cb9"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://dplyr.tidyverse.org/reference/arrange.html" class="external-link">arrange</a></span><span class="op">(</span><span class="va">collections_mm</span>, <span class="va">gs_collection</span>, <span class="va">gs_subcollection</span><span class="op">)</span></span>
-<span><span class="co">#&gt; <span style="color: #949494;"># A tibble: 13 × 3</span></span></span>
+<span><span class="co">#&gt; <span style="color: #949494;"># A tibble: 14 × 3</span></span></span>
 <span><span class="co">#&gt;    gs_collection gs_subcollection  gs_collection_name                </span></span>
 <span><span class="co">#&gt;    <span style="color: #949494; font-style: italic;">&lt;chr&gt;</span>         <span style="color: #949494; font-style: italic;">&lt;chr&gt;</span>             <span style="color: #949494; font-style: italic;">&lt;chr&gt;</span>                             </span></span>
 <span><span class="co">#&gt; <span style="color: #BCBCBC;"> 1</span> M2            <span style="color: #949494;">"</span>CGP<span style="color: #949494;">"</span>             Chemical and Genetic Perturbations</span></span>
@@ -189,10 +189,11 @@ database.</strong></p>
 <span><span class="co">#&gt; <span style="color: #BCBCBC;"> 7</span> M5            <span style="color: #949494;">"</span>GO:BP<span style="color: #949494;">"</span>           GO Biological Process             </span></span>
 <span><span class="co">#&gt; <span style="color: #BCBCBC;"> 8</span> M5            <span style="color: #949494;">"</span>GO:CC<span style="color: #949494;">"</span>           GO Cellular Component             </span></span>
 <span><span class="co">#&gt; <span style="color: #BCBCBC;"> 9</span> M5            <span style="color: #949494;">"</span>GO:MF<span style="color: #949494;">"</span>           GO Molecular Function             </span></span>
-<span><span class="co">#&gt; <span style="color: #BCBCBC;">10</span> M5            <span style="color: #949494;">"</span>MPT<span style="color: #949494;">"</span>             MP Tumor                          </span></span>
-<span><span class="co">#&gt; <span style="color: #BCBCBC;">11</span> M7            <span style="color: #949494;">""</span>                Immunologic Signature             </span></span>
-<span><span class="co">#&gt; <span style="color: #BCBCBC;">12</span> M8            <span style="color: #949494;">""</span>                Cell Type Signature               </span></span>
-<span><span class="co">#&gt; <span style="color: #BCBCBC;">13</span> MH            <span style="color: #949494;">""</span>                Hallmark</span></span></code></pre></div>
+<span><span class="co">#&gt; <span style="color: #BCBCBC;">10</span> M5            <span style="color: #949494;">"</span>MPO:MP<span style="color: #949494;">"</span>          Mammalian Phenotype               </span></span>
+<span><span class="co">#&gt; <span style="color: #BCBCBC;">11</span> M5            <span style="color: #949494;">"</span>MPO:MPT<span style="color: #949494;">"</span>         MP Tumor                          </span></span>
+<span><span class="co">#&gt; <span style="color: #BCBCBC;">12</span> M7            <span style="color: #949494;">""</span>                Immunologic Signature             </span></span>
+<span><span class="co">#&gt; <span style="color: #BCBCBC;">13</span> M8            <span style="color: #949494;">""</span>                Cell Type Signature               </span></span>
+<span><span class="co">#&gt; <span style="color: #BCBCBC;">14</span> MH            <span style="color: #949494;">""</span>                Hallmark</span></span></code></pre></div>
 <p>Check shared collections (matched by name).</p>
 <div class="sourceCode" id="cb10"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/sort.html" class="external-link">sort</a></span><span class="op">(</span><span class="fu"><a href="https://generics.r-lib.org/reference/setops.html" class="external-link">intersect</a></span><span class="op">(</span><span class="va">collections_hs</span><span class="op">$</span><span class="va">gs_collection_name</span>, <span class="va">collections_mm</span><span class="op">$</span><span class="va">gs_collection_name</span><span class="op">)</span><span class="op">)</span></span>
@@ -222,7 +223,7 @@ database.</strong></p>
 <p>Check mouse-only collections.</p>
 <div class="sourceCode" id="cb12"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/sort.html" class="external-link">sort</a></span><span class="op">(</span><span class="fu"><a href="https://generics.r-lib.org/reference/setops.html" class="external-link">setdiff</a></span><span class="op">(</span><span class="va">collections_mm</span><span class="op">$</span><span class="va">gs_collection_name</span>, <span class="va">collections_hs</span><span class="op">$</span><span class="va">gs_collection_name</span><span class="op">)</span><span class="op">)</span></span>
-<span><span class="co">#&gt; [1] "Immunologic Signature" "MP Tumor"</span></span></code></pre></div>
+<span><span class="co">#&gt; [1] "Immunologic Signature" "Mammalian Phenotype"   "MP Tumor"</span></span></code></pre></div>
 <p><strong>The mouse database is not a simple translation of the human
 one. Many collections are shared, but there are also unique ones in each
 database.</strong></p>
@@ -237,8 +238,8 @@ sets may have originated from a different species.</p>
 <span><span class="co">#&gt; <span style="color: #949494;"># A tibble: 5 × 2</span></span></span>
 <span><span class="co">#&gt;   gs_source_species     n</span></span>
 <span><span class="co">#&gt;   <span style="color: #949494; font-style: italic;">&lt;chr&gt;</span>             <span style="color: #949494; font-style: italic;">&lt;int&gt;</span></span></span>
-<span><span class="co">#&gt; <span style="color: #BCBCBC;">1</span> HS                <span style="text-decoration: underline;">31</span>048</span></span>
-<span><span class="co">#&gt; <span style="color: #BCBCBC;">2</span> MM                 <span style="text-decoration: underline;">3</span>959</span></span>
+<span><span class="co">#&gt; <span style="color: #BCBCBC;">1</span> HS                <span style="text-decoration: underline;">30</span>779</span></span>
+<span><span class="co">#&gt; <span style="color: #BCBCBC;">2</span> MM                 <span style="text-decoration: underline;">3</span>960</span></span>
 <span><span class="co">#&gt; <span style="color: #BCBCBC;">3</span> RN                   31</span></span>
 <span><span class="co">#&gt; <span style="color: #BCBCBC;">4</span> RM                    6</span></span>
 <span><span class="co">#&gt; <span style="color: #BCBCBC;">5</span> DR                    5</span></span></code></pre></div>
@@ -247,7 +248,7 @@ sets may have originated from a different species.</p>
 <span><span class="co">#&gt; <span style="color: #949494;"># A tibble: 3 × 2</span></span></span>
 <span><span class="co">#&gt;   gs_source_species     n</span></span>
 <span><span class="co">#&gt;   <span style="color: #949494; font-style: italic;">&lt;chr&gt;</span>             <span style="color: #949494; font-style: italic;">&lt;int&gt;</span></span></span>
-<span><span class="co">#&gt; <span style="color: #BCBCBC;">1</span> MM                <span style="text-decoration: underline;">16</span>719</span></span>
+<span><span class="co">#&gt; <span style="color: #BCBCBC;">1</span> MM                <span style="text-decoration: underline;">23</span>532</span></span>
 <span><span class="co">#&gt; <span style="color: #BCBCBC;">2</span> HS                    6</span></span>
 <span><span class="co">#&gt; <span style="color: #BCBCBC;">3</span> RN                    2</span></span></code></pre></div>
 <p><strong>Not all human gene sets are based on human experiments.
@@ -271,26 +272,26 @@ extensive analysis.</p>
 <span><span class="co">#&gt;   Cancer Modules                          0  431    0    0    0</span></span>
 <span><span class="co">#&gt;   Canonical Pathways                      0   19    0    0    0</span></span>
 <span><span class="co">#&gt;   Cell Type Signature                     0  866    0    0    0</span></span>
-<span><span class="co">#&gt;   Chemical and Genetic Perturbations      5 2582  932    6   29</span></span>
+<span><span class="co">#&gt;   Chemical and Genetic Perturbations      5 2586  933    6   29</span></span>
 <span><span class="co">#&gt;   Computational Perturbation Signature    0   62    0    0    0</span></span>
 <span><span class="co">#&gt;   Curated Cancer Cell Atlas gene sets     0  148    0    0    0</span></span>
-<span><span class="co">#&gt;   GO Biological Process                   0 7535    0    0    0</span></span>
-<span><span class="co">#&gt;   GO Cellular Component                   0 1080    0    0    0</span></span>
-<span><span class="co">#&gt;   GO Molecular Function                   0 1870    0    0    0</span></span>
-<span><span class="co">#&gt;   GTRD                                    0  503    0    0    0</span></span>
+<span><span class="co">#&gt;   GO Biological Process                   0 6903    0    0    0</span></span>
+<span><span class="co">#&gt;   GO Cellular Component                   0 1094    0    0    0</span></span>
+<span><span class="co">#&gt;   GO Molecular Function                   0 1916    0    0    0</span></span>
+<span><span class="co">#&gt;   GTRD                                    0  501    0    0    0</span></span>
 <span><span class="co">#&gt;   Hallmark                                0   50    0    0    0</span></span>
 <span><span class="co">#&gt;   HIPC Vaccine Response                   0  346    0    0    0</span></span>
-<span><span class="co">#&gt;   Human Phenotype Ontology                0 5793    0    0    0</span></span>
+<span><span class="co">#&gt;   Human Phenotype Ontology                0 5932    0    0    0</span></span>
 <span><span class="co">#&gt;   ImmuneSigDB                             0 1888 2984    0    0</span></span>
 <span><span class="co">#&gt;   KEGG Legacy Pathways                    0  186    0    0    0</span></span>
-<span><span class="co">#&gt;   KEGG Medicus Pathways                   0  658    0    0    0</span></span>
+<span><span class="co">#&gt;   KEGG Medicus Pathways                   0  790    0    0    0</span></span>
 <span><span class="co">#&gt;   MIR_Legacy                              0  221    0    0    0</span></span>
 <span><span class="co">#&gt;   miRDB                                   0 2377    0    0    0</span></span>
 <span><span class="co">#&gt;   Oncogenic Signature                     0  144   43    0    2</span></span>
 <span><span class="co">#&gt;   PID Pathways                            0  196    0    0    0</span></span>
-<span><span class="co">#&gt;   Reactome Pathways                       0 1839    0    0    0</span></span>
+<span><span class="co">#&gt;   Reactome Pathways                       0 1867    0    0    0</span></span>
 <span><span class="co">#&gt;   TFT_Legacy                              0  610    0    0    0</span></span>
-<span><span class="co">#&gt;   WikiPathways                            0  925    0    0    0</span></span></code></pre></div>
+<span><span class="co">#&gt;   WikiPathways                            0  927    0    0    0</span></span></code></pre></div>
 <p>Check only the human-specific collections.</p>
 <div class="sourceCode" id="cb16"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">genesets_hs</span> <span class="op">|&gt;</span></span>
@@ -304,10 +305,10 @@ extensive analysis.</p>
 <span><span class="co">#&gt;   Computational Perturbation Signature   62    0    0</span></span>
 <span><span class="co">#&gt;   Curated Cancer Cell Atlas gene sets   148    0    0</span></span>
 <span><span class="co">#&gt;   HIPC Vaccine Response                 346    0    0</span></span>
-<span><span class="co">#&gt;   Human Phenotype Ontology             5793    0    0</span></span>
+<span><span class="co">#&gt;   Human Phenotype Ontology             5932    0    0</span></span>
 <span><span class="co">#&gt;   ImmuneSigDB                          1888 2984    0</span></span>
 <span><span class="co">#&gt;   KEGG Legacy Pathways                  186    0    0</span></span>
-<span><span class="co">#&gt;   KEGG Medicus Pathways                 658    0    0</span></span>
+<span><span class="co">#&gt;   KEGG Medicus Pathways                 790    0    0</span></span>
 <span><span class="co">#&gt;   MIR_Legacy                            221    0    0</span></span>
 <span><span class="co">#&gt;   Oncogenic Signature                   144   43    2</span></span>
 <span><span class="co">#&gt;   PID Pathways                          196    0    0</span></span>
@@ -322,9 +323,9 @@ more mouse-derived gene sets.</p>
 <p>Check how many gene sets are present in each database.</p>
 <div class="sourceCode" id="cb17"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/message.html" class="external-link">message</a></span><span class="op">(</span><span class="st">"Number of HS gene sets: "</span>, <span class="fu"><a href="https://rdrr.io/r/base/nrow.html" class="external-link">nrow</a></span><span class="op">(</span><span class="va">genesets_hs</span><span class="op">)</span><span class="op">)</span></span>
-<span><span class="co">#&gt; Number of HS gene sets: 35049</span></span>
+<span><span class="co">#&gt; Number of HS gene sets: 34781</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/message.html" class="external-link">message</a></span><span class="op">(</span><span class="st">"Number of MM gene sets: "</span>, <span class="fu"><a href="https://rdrr.io/r/base/nrow.html" class="external-link">nrow</a></span><span class="op">(</span><span class="va">genesets_mm</span><span class="op">)</span><span class="op">)</span></span>
-<span><span class="co">#&gt; Number of MM gene sets: 16727</span></span></code></pre></div>
+<span><span class="co">#&gt; Number of MM gene sets: 23540</span></span></code></pre></div>
 <p><strong>The human database contains a larger number of gene sets than
 the mouse database.</strong></p>
 <p>For gene set comparisons, let’s subset to only the shared
@@ -335,9 +336,9 @@ collections.</p>
 <p>Check the number of gene sets in the shared collections.</p>
 <div class="sourceCode" id="cb19"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/message.html" class="external-link">message</a></span><span class="op">(</span><span class="st">"Number of HS gene sets (shared collections): "</span>, <span class="fu"><a href="https://rdrr.io/r/base/nrow.html" class="external-link">nrow</a></span><span class="op">(</span><span class="va">genesets_hs</span><span class="op">)</span><span class="op">)</span></span>
-<span><span class="co">#&gt; Number of HS gene sets (shared collections): 20891</span></span>
+<span><span class="co">#&gt; Number of HS gene sets (shared collections): 20352</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/message.html" class="external-link">message</a></span><span class="op">(</span><span class="st">"Number of MM gene sets (shared collections): "</span>, <span class="fu"><a href="https://rdrr.io/r/base/nrow.html" class="external-link">nrow</a></span><span class="op">(</span><span class="va">genesets_mm</span><span class="op">)</span><span class="op">)</span></span>
-<span><span class="co">#&gt; Number of MM gene sets (shared collections): 15848</span></span></code></pre></div>
+<span><span class="co">#&gt; Number of MM gene sets (shared collections): 15888</span></span></code></pre></div>
 <p><strong>The human database includes more gene sets even after
 subsetting to only the shared collections.</strong></p>
 <p>Define a helper for the set overlap diagrams used throughout.</p>
@@ -397,14 +398,14 @@ that penalizes size differences).</p>
 <span><span class="co">#&gt;    collection_name                     n_hs  n_mm n_shared overlap jaccard</span></span>
 <span><span class="co">#&gt;    <span style="color: #949494; font-style: italic;">&lt;chr&gt;</span>                              <span style="color: #949494; font-style: italic;">&lt;int&gt;</span> <span style="color: #949494; font-style: italic;">&lt;int&gt;</span>    <span style="color: #949494; font-style: italic;">&lt;int&gt;</span>   <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span>   <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span></span></span>
 <span><span class="co">#&gt; <span style="color: #BCBCBC;"> 1</span> Hallmark                              50    50       50   1       1    </span></span>
-<span><span class="co">#&gt; <span style="color: #BCBCBC;"> 2</span> GO Molecular Function               <span style="text-decoration: underline;">1</span>870  <span style="text-decoration: underline;">1</span>899     <span style="text-decoration: underline;">1</span>766   0.944   0.882</span></span>
-<span><span class="co">#&gt; <span style="color: #BCBCBC;"> 3</span> GO Biological Process               <span style="text-decoration: underline;">7</span>535  <span style="text-decoration: underline;">7</span>781     <span style="text-decoration: underline;">7</span>138   0.947   0.873</span></span>
-<span><span class="co">#&gt; <span style="color: #BCBCBC;"> 4</span> BioCarta Pathways                    292   252      252   1       0.863</span></span>
-<span><span class="co">#&gt; <span style="color: #BCBCBC;"> 5</span> GO Cellular Component               <span style="text-decoration: underline;">1</span>080  <span style="text-decoration: underline;">1</span>067      990   0.928   0.856</span></span>
-<span><span class="co">#&gt; <span style="color: #BCBCBC;"> 6</span> Reactome Pathways                   <span style="text-decoration: underline;">1</span>839  <span style="text-decoration: underline;">1</span>333     <span style="text-decoration: underline;">1</span>291   0.968   0.686</span></span>
-<span><span class="co">#&gt; <span style="color: #BCBCBC;"> 7</span> Chemical and Genetic Perturbations  <span style="text-decoration: underline;">3</span>554   984      887   0.901   0.243</span></span>
-<span><span class="co">#&gt; <span style="color: #BCBCBC;"> 8</span> WikiPathways                         925   202      105   0.52    0.103</span></span>
-<span><span class="co">#&gt; <span style="color: #BCBCBC;"> 9</span> GTRD                                 503   279       41   0.147   0.055</span></span>
+<span><span class="co">#&gt; <span style="color: #BCBCBC;"> 2</span> GO Molecular Function               <span style="text-decoration: underline;">1</span>916  <span style="text-decoration: underline;">1</span>945     <span style="text-decoration: underline;">1</span>809   0.944   0.882</span></span>
+<span><span class="co">#&gt; <span style="color: #BCBCBC;"> 3</span> BioCarta Pathways                    292   252      252   1       0.863</span></span>
+<span><span class="co">#&gt; <span style="color: #BCBCBC;"> 4</span> GO Cellular Component               <span style="text-decoration: underline;">1</span>094  <span style="text-decoration: underline;">1</span>088     <span style="text-decoration: underline;">1</span>011   0.929   0.863</span></span>
+<span><span class="co">#&gt; <span style="color: #BCBCBC;"> 5</span> GO Biological Process               <span style="text-decoration: underline;">6</span>903  <span style="text-decoration: underline;">7</span>738     <span style="text-decoration: underline;">6</span>534   0.947   0.806</span></span>
+<span><span class="co">#&gt; <span style="color: #BCBCBC;"> 6</span> Reactome Pathways                   <span style="text-decoration: underline;">1</span>867  <span style="text-decoration: underline;">1</span>350     <span style="text-decoration: underline;">1</span>309   0.97    0.686</span></span>
+<span><span class="co">#&gt; <span style="color: #BCBCBC;"> 7</span> Chemical and Genetic Perturbations  <span style="text-decoration: underline;">3</span>559   985      888   0.902   0.243</span></span>
+<span><span class="co">#&gt; <span style="color: #BCBCBC;"> 8</span> WikiPathways                         927   200      105   0.525   0.103</span></span>
+<span><span class="co">#&gt; <span style="color: #BCBCBC;"> 9</span> GTRD                                 501   279       41   0.147   0.055</span></span>
 <span><span class="co">#&gt; <span style="color: #BCBCBC;">10</span> miRDB                               <span style="text-decoration: underline;">2</span>377  <span style="text-decoration: underline;">1</span>768       10   0.006   0.002</span></span>
 <span><span class="co">#&gt; <span style="color: #BCBCBC;">11</span> Cell Type Signature                  866   233        0   0       0</span></span></code></pre></div>
 <p>The degree of overlap at the gene set level varies widely across
@@ -482,8 +483,8 @@ characterized.</p>
 <span><span class="co">#&gt;  [1] "0610005C13Rik" "0610009E02Rik" "0610009L18Rik" "0610012D04Rik"</span></span>
 <span><span class="co">#&gt;  [5] "0610031O16Rik" "0610033M10Rik" "0610038B21Rik" "0610039K10Rik"</span></span>
 <span><span class="co">#&gt;  [9] "0610040B10Rik" "0610040F04Rik" "0610043K17Rik" "1110002J07Rik"</span></span>
-<span><span class="co">#&gt; [13] "1110002L01Rik" "1110002O04Rik" "1110006O24Rik" "1110008E08Rik"</span></span>
-<span><span class="co">#&gt; [17] "1110015O18Rik" "1110018N20Rik" "1110019D14Rik" "1110020A21Rik"</span></span></code></pre></div>
+<span><span class="co">#&gt; [13] "1110002L01Rik" "1110002O04Rik" "1110003F10Rik" "1110006O24Rik"</span></span>
+<span><span class="co">#&gt; [17] "1110008E08Rik" "1110015O18Rik" "1110018N20Rik" "1110019D14Rik"</span></span></code></pre></div>
 <div class="section level3">
 <h3 id="all-shared-gene-sets">All shared gene sets<a class="anchor" aria-label="anchor" href="#all-shared-gene-sets"></a>
 </h3>
@@ -513,7 +514,7 @@ so differences in membership should be minimal.</p>
 database.</p>
 <div class="sourceCode" id="cb34"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/length.html" class="external-link">length</a></span><span class="op">(</span><span class="fu"><a href="https://generics.r-lib.org/reference/setops.html" class="external-link">setdiff</a></span><span class="op">(</span><span class="va">mm_h</span><span class="op">$</span><span class="va">gs_name_gene</span>, <span class="va">hs_h</span><span class="op">$</span><span class="va">gs_name_gene</span><span class="op">)</span><span class="op">)</span> <span class="op">/</span> <span class="fu"><a href="https://dplyr.tidyverse.org/reference/n_distinct.html" class="external-link">n_distinct</a></span><span class="op">(</span><span class="va">mm_h</span><span class="op">$</span><span class="va">gs_name_gene</span><span class="op">)</span></span>
-<span><span class="co">#&gt; [1] 0.01585315</span></span></code></pre></div>
+<span><span class="co">#&gt; [1] 0.01599221</span></span></code></pre></div>
 <div class="sourceCode" id="cb35"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu">plot_overlap</span><span class="op">(</span></span>
 <span>  <span class="va">hs_h</span><span class="op">$</span><span class="va">gs_name_gene</span>,</span>
@@ -534,7 +535,7 @@ so larger differences are expected.</p>
 database.</p>
 <div class="sourceCode" id="cb37"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/length.html" class="external-link">length</a></span><span class="op">(</span><span class="fu"><a href="https://generics.r-lib.org/reference/setops.html" class="external-link">setdiff</a></span><span class="op">(</span><span class="va">mm_cgp</span><span class="op">$</span><span class="va">gs_name_gene</span>, <span class="va">hs_cgp</span><span class="op">$</span><span class="va">gs_name_gene</span><span class="op">)</span><span class="op">)</span> <span class="op">/</span> <span class="fu"><a href="https://dplyr.tidyverse.org/reference/n_distinct.html" class="external-link">n_distinct</a></span><span class="op">(</span><span class="va">mm_cgp</span><span class="op">$</span><span class="va">gs_name_gene</span><span class="op">)</span></span>
-<span><span class="co">#&gt; [1] 0.07838869</span></span></code></pre></div>
+<span><span class="co">#&gt; [1] 0.07496566</span></span></code></pre></div>
 <div class="sourceCode" id="cb38"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu">plot_overlap</span><span class="op">(</span></span>
 <span>  <span class="va">hs_cgp</span><span class="op">$</span><span class="va">gs_name_gene</span>,</span>
