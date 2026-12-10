@@ -4,9 +4,9 @@ pkg_env <- new.env(parent = emptyenv())
 
 # download_zip() and resolve_cache() share the filename
 release <- list(
-  url = "https://zenodo.org/records/18968178/files/msigdb.2026.1.zip?download=1",
-  zip_name = "msigdb.2026.1.zip",
-  md5 = "512ba99c6827141a9d471972b812d4ac"
+  url = "https://zenodo.org/records/25063128/files/msigdb.2026.2.zip?download=1",
+  zip_name = "msigdb.2026.2.zip",
+  md5 = "1c74c2fd0ecc75573722619827f8957d"
 )
 
 #' Load the gene sets database

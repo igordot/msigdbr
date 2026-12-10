@@ -67,7 +67,7 @@ test_that("species", {
   expect_lt(max(table(m_hs_hs_sym$gs_id)), 2001)
   m_hs_hs_ens <- distinct(m_hs_hs, gs_id, db_ensembl_gene)
   expect_equal(min(table(m_hs_hs_ens$gs_id)), 5)
-  expect_lt(max(table(m_hs_hs_ens$gs_id)), 2001)
+  expect_lt(max(table(m_hs_hs_ens$gs_id)), 2005)
 
   # Human database and mouse genes
   m_hs_mm <- msigdbr(species = "Mus musculus")
@@ -100,8 +100,8 @@ test_that("species", {
   expect_equal(n_distinct(m_mm_mm$db_version), 1)
   expect_identical(unique(m_mm_mm$db_target_species), "MM")
   # Overall dimensions
-  expect_gt(nrow(m_mm_mm), 1600000)
-  expect_lt(nrow(m_mm_mm), 1900000)
+  expect_gt(nrow(m_mm_mm), 2200000)
+  expect_lt(nrow(m_mm_mm), 2400000)
   expect_gt(n_distinct(m_mm_mm$gs_collection), 5)
   expect_gt(n_distinct(m_mm_mm$gs_subcollection), 10)
   expect_gt(n_distinct(m_mm_mm$gs_id), 16000)
