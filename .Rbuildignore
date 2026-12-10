@@ -13,4 +13,6 @@
 ^vignettes/articles$
 ^[.]?air[.]toml$
 ^\.vscode$
+^AGENTS\.md$
+^\.claude$
 ^\.remember$

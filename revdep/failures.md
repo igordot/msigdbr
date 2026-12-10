@@ -24,8 +24,8 @@ Run `revdepcheck::revdep_details(, "CAESAR.Suite")` for more info
 ** package ‘CAESAR.Suite’ successfully unpacked and MD5 sums checked
 ** using staged installation
 ** libs
-using C++ compiler: ‘Apple clang version 21.0.0 (clang-2100.1.1.101)’
-using SDK: ‘MacOSX26.5.sdk’
+using C++ compiler: ‘Apple clang version 21.0.0 (clang-2100.4.1.1)’
+using SDK: ‘MacOSX27.2.sdk’
 clang++ -arch arm64 -std=gnu++20 -I"/Library/Frameworks/R.framework/Versions/4.6/Resources/include" -DNDEBUG  -I'/Users/id460/Library/CloudStorage/Dropbox-NYULangoneHealth/Igor Dolgalev/repos/msigdbr/revdep/library.noindex/CAESAR.Suite/Rcpp/include' -I'/Users/id460/Library/CloudStorage/Dropbox-NYULangoneHealth/Igor Dolgalev/repos/msigdbr/revdep/library.noindex/CAESAR.Suite/RcppArmadillo/include' -I/opt/R/arm64/include    -fPIC  -falign-functions=64 -Wall -g -O2   -c RcppExports.cpp -o RcppExports.o
 clang++ -arch arm64 -std=gnu++20 -I"/Library/Frameworks/R.framework/Versions/4.6/Resources/include" -DNDEBUG  -I'/Users/id460/Library/CloudStorage/Dropbox-NYULangoneHealth/Igor Dolgalev/repos/msigdbr/revdep/library.noindex/CAESAR.Suite/Rcpp/include' -I'/Users/id460/Library/CloudStorage/Dropbox-NYULangoneHealth/Igor Dolgalev/repos/msigdbr/revdep/library.noindex/CAESAR.Suite/RcppArmadillo/include' -I/opt/R/arm64/include    -fPIC  -falign-functions=64 -Wall -g -O2   -c gene_embed.cpp -o gene_embed.o
 clang++ -arch arm64 -std=gnu++20 -I"/Library/Frameworks/R.framework/Versions/4.6/Resources/include" -DNDEBUG  -I'/Users/id460/Library/CloudStorage/Dropbox-NYULangoneHealth/Igor Dolgalev/repos/msigdbr/revdep/library.noindex/CAESAR.Suite/Rcpp/include' -I'/Users/id460/Library/CloudStorage/Dropbox-NYULangoneHealth/Igor Dolgalev/repos/msigdbr/revdep/library.noindex/CAESAR.Suite/RcppArmadillo/include' -I/opt/R/arm64/include    -fPIC  -falign-functions=64 -Wall -g -O2   -c imfactor.cpp -o imfactor.o
@@ -48,8 +48,8 @@ ERROR: compilation failed for package ‘CAESAR.Suite’
 ** package ‘CAESAR.Suite’ successfully unpacked and MD5 sums checked
 ** using staged installation
 ** libs
-using C++ compiler: ‘Apple clang version 21.0.0 (clang-2100.1.1.101)’
-using SDK: ‘MacOSX26.5.sdk’
+using C++ compiler: ‘Apple clang version 21.0.0 (clang-2100.4.1.1)’
+using SDK: ‘MacOSX27.2.sdk’
 clang++ -arch arm64 -std=gnu++20 -I"/Library/Frameworks/R.framework/Versions/4.6/Resources/include" -DNDEBUG  -I'/Users/id460/Library/CloudStorage/Dropbox-NYULangoneHealth/Igor Dolgalev/repos/msigdbr/revdep/library.noindex/CAESAR.Suite/Rcpp/include' -I'/Users/id460/Library/CloudStorage/Dropbox-NYULangoneHealth/Igor Dolgalev/repos/msigdbr/revdep/library.noindex/CAESAR.Suite/RcppArmadillo/include' -I/opt/R/arm64/include    -fPIC  -falign-functions=64 -Wall -g -O2   -c RcppExports.cpp -o RcppExports.o
 clang++ -arch arm64 -std=gnu++20 -I"/Library/Frameworks/R.framework/Versions/4.6/Resources/include" -DNDEBUG  -I'/Users/id460/Library/CloudStorage/Dropbox-NYULangoneHealth/Igor Dolgalev/repos/msigdbr/revdep/library.noindex/CAESAR.Suite/Rcpp/include' -I'/Users/id460/Library/CloudStorage/Dropbox-NYULangoneHealth/Igor Dolgalev/repos/msigdbr/revdep/library.noindex/CAESAR.Suite/RcppArmadillo/include' -I/opt/R/arm64/include    -fPIC  -falign-functions=64 -Wall -g -O2   -c gene_embed.cpp -o gene_embed.o
 clang++ -arch arm64 -std=gnu++20 -I"/Library/Frameworks/R.framework/Versions/4.6/Resources/include" -DNDEBUG  -I'/Users/id460/Library/CloudStorage/Dropbox-NYULangoneHealth/Igor Dolgalev/repos/msigdbr/revdep/library.noindex/CAESAR.Suite/Rcpp/include' -I'/Users/id460/Library/CloudStorage/Dropbox-NYULangoneHealth/Igor Dolgalev/repos/msigdbr/revdep/library.noindex/CAESAR.Suite/RcppArmadillo/include' -I/opt/R/arm64/include    -fPIC  -falign-functions=64 -Wall -g -O2   -c imfactor.cpp -o imfactor.o

@@ -1,29 +1,29 @@
 # Platform
 
-|field    |value                                                                       |
-|:--------|:---------------------------------------------------------------------------|
-|version  |R version 4.6.1 (2026-06-24)                                                |
-|os       |macOS Tahoe 26.5.2                                                          |
-|system   |aarch64, darwin23                                                           |
-|ui       |RStudio                                                                     |
-|language |(EN)                                                                        |
-|collate  |en_US.UTF-8                                                                 |
-|ctype    |en_US.UTF-8                                                                 |
-|tz       |America/New_York                                                            |
-|date     |2026-08-15                                                                  |
-|rstudio  |2026.08.0+187 Yellow Yarrow (desktop)                                       |
-|pandoc   |NA                                                                          |
-|quarto   |1.9.38 @ /Applications/RStudio.app/Contents/Resources/app/quarto/bin/quarto |
+|field    |value                                 |
+|:--------|:-------------------------------------|
+|version  |R version 4.6.2 (2026-10-29)          |
+|os       |macOS Golden Gate 27.2.1              |
+|system   |aarch64, darwin23                     |
+|ui       |RStudio                               |
+|language |(EN)                                  |
+|collate  |en_US.UTF-8                           |
+|ctype    |en_US.UTF-8                           |
+|tz       |America/New_York                      |
+|date     |2026-12-10                            |
+|rstudio  |2026.11.0+203 Montauk Daisy (desktop) |
+|pandoc   |3.14 @ /opt/homebrew/bin/pandoc       |
+|quarto   |1.11.9 @ /usr/local/bin/quarto        |
 
 # Dependencies
 
 |package    |old    |new    |Δ  |
 |:----------|:------|:------|:--|
-|msigdbr    |26.1.0 |26.1.1 |*  |
+|msigdbr    |26.1.1 |26.2.0 |*  |
 |assertthat |0.2.1  |0.2.1  |   |
 |babelgene  |22.9   |22.9   |   |
 |cli        |3.6.6  |3.6.6  |   |
-|curl       |7.1.0  |7.1.0  |   |
+|curl       |8.2.0  |8.2.0  |   |
 |dplyr      |1.2.1  |1.2.1  |   |
 |generics   |0.1.4  |0.1.4  |   |
 |glue       |1.8.1  |1.8.1  |   |

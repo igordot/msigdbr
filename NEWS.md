@@ -1,3 +1,8 @@
+# msigdbr 26.2.0
+
+* Uses MSigDB v2026.2.
+* Restores missing or unreadable cache files and retries failed downloads.
+
 # msigdbr 26.1.1
 
 * Handles partial downloads of gene set data more reliably.
