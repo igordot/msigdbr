@@ -4,39 +4,38 @@
 
 CRAN release: 2026-08-20
 
-- Fixed ortholog caching that could return incomplete gene sets
-  depending on request order
-  ([\#62](https://github.com/igordot/msigdbr/issues/62))
-- Made the gene set download more resilient to partial downloads.
+- Handles partial downloads of gene set data more reliably.
+- [`msigdbr()`](https://igordot.github.io/msigdbr/reference/msigdbr.md)
+  returns the full set of available ortholog mappings regardless of
+  request order ([\#62](https://github.com/igordot/msigdbr/issues/62)).
 
 ## msigdbr 26.1.0
 
 CRAN release: 2026-03-12
 
-- Updated to MSigDB v2026.1.
-- Split source data per collection for faster loading.
+- Uses MSigDB v2026.1.
+- Splits the gene set data by collection for faster access.
 
 ## msigdbr 25.1.1
 
 CRAN release: 2025-07-21
 
-- Updated tests and examples to comply with CRAN policies.
+- Updates tests and examples to meet CRAN requirements.
 
 ## msigdbr 25.1.0
 
 CRAN release: 2025-07-03
 
-- Included the MSigDB v2025.1 data.
+- Uses MSigDB v2025.1.
 
 ## msigdbr 24.1.0
 
 CRAN release: 2025-05-13
 
-- Updated the package to download the data, removing the non-CRAN data
-  package dependency.
-- Included the MSigDB v2024.1 data.
-- Updated the package versioning scheme so it is tied to the MSigDB
-  release.
+- Downloads the data automatically, removing the non-CRAN data package
+  dependency.
+- Uses MSigDB v2024.1.
+- Ties the package version to the MSigDB release.
 
 ## msigdbr 10.0.2
 
@@ -65,16 +64,6 @@ CRAN release: 2025-03-12
   [`msigdbr()`](https://igordot.github.io/msigdbr/reference/msigdbr.md)
   arguments `gs_cat` and `gs_subcat` to `gs_collection` and
   `gs_subcollection`.
-
-## msigdbr 2023.1.1
-
-- Based on MSigDB v2023.1.Hs release.
-- Not available on CRAN.
-
-## msigdbr 2022.1.1
-
-- Based on MSigDB v2022.1.Hs release.
-- Not available on CRAN.
 
 ## msigdbr 7.5.1
 

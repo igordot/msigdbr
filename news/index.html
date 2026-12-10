@@ -36,27 +36,28 @@
 
     <div class="section level2">
 <h2 class="pkg-version" data-toc-text="26.1.1" id="msigdbr-2611">msigdbr 26.1.1<a class="anchor" aria-label="anchor" href="#msigdbr-2611"></a></h2><p class="text-muted">CRAN release: 2026-08-20</p>
-<ul><li>Fixed ortholog caching that could return incomplete gene sets depending on request order (<a href="https://github.com/igordot/msigdbr/issues/62" class="external-link">#62</a>)</li>
-<li>Made the gene set download more resilient to partial downloads.</li>
+<ul><li>Handles partial downloads of gene set data more reliably.</li>
+<li>
+<code><a href="../reference/msigdbr.html">msigdbr()</a></code> returns the full set of available ortholog mappings regardless of request order (<a href="https://github.com/igordot/msigdbr/issues/62" class="external-link">#62</a>).</li>
 </ul></div>
     <div class="section level2">
 <h2 class="pkg-version" data-toc-text="26.1.0" id="msigdbr-2610">msigdbr 26.1.0<a class="anchor" aria-label="anchor" href="#msigdbr-2610"></a></h2><p class="text-muted">CRAN release: 2026-03-12</p>
-<ul><li>Updated to MSigDB v2026.1.</li>
-<li>Split source data per collection for faster loading.</li>
+<ul><li>Uses MSigDB v2026.1.</li>
+<li>Splits the gene set data by collection for faster access.</li>
 </ul></div>
     <div class="section level2">
 <h2 class="pkg-version" data-toc-text="25.1.1" id="msigdbr-2511">msigdbr 25.1.1<a class="anchor" aria-label="anchor" href="#msigdbr-2511"></a></h2><p class="text-muted">CRAN release: 2025-07-21</p>
-<ul><li>Updated tests and examples to comply with CRAN policies.</li>
+<ul><li>Updates tests and examples to meet CRAN requirements.</li>
 </ul></div>
     <div class="section level2">
 <h2 class="pkg-version" data-toc-text="25.1.0" id="msigdbr-2510">msigdbr 25.1.0<a class="anchor" aria-label="anchor" href="#msigdbr-2510"></a></h2><p class="text-muted">CRAN release: 2025-07-03</p>
-<ul><li>Included the MSigDB v2025.1 data.</li>
+<ul><li>Uses MSigDB v2025.1.</li>
 </ul></div>
     <div class="section level2">
 <h2 class="pkg-version" data-toc-text="24.1.0" id="msigdbr-2410">msigdbr 24.1.0<a class="anchor" aria-label="anchor" href="#msigdbr-2410"></a></h2><p class="text-muted">CRAN release: 2025-05-13</p>
-<ul><li>Updated the package to download the data, removing the non-CRAN data package dependency.</li>
-<li>Included the MSigDB v2024.1 data.</li>
-<li>Updated the package versioning scheme so it is tied to the MSigDB release.</li>
+<ul><li>Downloads the data automatically, removing the non-CRAN data package dependency.</li>
+<li>Uses MSigDB v2024.1.</li>
+<li>Ties the package version to the MSigDB release.</li>
 </ul></div>
     <div class="section level2">
 <h2 class="pkg-version" data-toc-text="10.0.2" id="msigdbr-1002">msigdbr 10.0.2<a class="anchor" aria-label="anchor" href="#msigdbr-1002"></a></h2><p class="text-muted">CRAN release: 2025-04-14</p>
@@ -73,16 +74,6 @@
 <li>Added support for mouse versions of MSigDB (<code><a href="../reference/msigdbr.html">msigdbr()</a></code> gains a <code>db_species</code> argument).</li>
 <li>Updated the annotation fields in the returned gene sets.</li>
 <li>Updated the <code><a href="../reference/msigdbr.html">msigdbr()</a></code> arguments <code>gs_cat</code> and <code>gs_subcat</code> to <code>gs_collection</code> and <code>gs_subcollection</code>.</li>
-</ul></div>
-    <div class="section level2">
-<h2 class="pkg-version" data-toc-text="2023.1.1" id="msigdbr-202311">msigdbr 2023.1.1<a class="anchor" aria-label="anchor" href="#msigdbr-202311"></a></h2>
-<ul><li>Based on MSigDB v2023.1.Hs release.</li>
-<li>Not available on CRAN.</li>
-</ul></div>
-    <div class="section level2">
-<h2 class="pkg-version" data-toc-text="2022.1.1" id="msigdbr-202211">msigdbr 2022.1.1<a class="anchor" aria-label="anchor" href="#msigdbr-202211"></a></h2>
-<ul><li>Based on MSigDB v2022.1.Hs release.</li>
-<li>Not available on CRAN.</li>
 </ul></div>
     <div class="section level2">
 <h2 class="pkg-version" data-toc-text="7.5.1" id="msigdbr-751">msigdbr 7.5.1<a class="anchor" aria-label="anchor" href="#msigdbr-751"></a></h2><p class="text-muted">CRAN release: 2022-03-30</p>
