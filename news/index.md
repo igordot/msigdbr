@@ -1,5 +1,13 @@
 # Changelog
 
+## msigdbr 26.2.0
+
+CRAN release: 2026-12-10
+
+- Uses MSigDB v2026.2.
+- Restores missing or unreadable cache files and retries failed
+  downloads.
+
 ## msigdbr 26.1.1
 
 CRAN release: 2026-08-20
